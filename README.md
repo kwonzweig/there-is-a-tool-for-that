@@ -28,13 +28,13 @@ npx skills add kwonzweig/there-is-a-tool-for-that
 
 ## What the agent does
 
-1. Checks what you already have.
+1. Checks what you already have and keeps searching when you ask for alternatives.
 2. For adoption or replacement decisions, reads practitioner comparisons and real usage accounts to understand recurring approaches and widely used options.
 3. Weighs adoption and independent experience alongside the actual docs, code or `SKILL.md`, using the same standard for established and niche tools.
-4. Picks the most-starred candidate that fits, unless you choose to have several candidates evaluated or to pick one yourself.
+4. Ranks options by your criteria. GitHub stars can break a tie between equally suitable repositories.
 5. Explains how that evidence affected the shortlist and choice, including what it couldn't verify.
 
-It kicks in before unfamiliar or recurring work, or when you ask for a tool. It starts from a [list of known sources](skills/find-tools/references/known-sources.md), GitHub trending, Trendshift and skills.sh first, and searches the web past it. When Vercel's [find-skills](https://github.com/vercel-labs/skills/tree/main/skills/find-skills) is available, it also follows that skill's discovery procedure. Unread sources stay visible as gaps instead of becoming a finished recommendation.
+It uses [sources suited to the kind of tool](skills/find-tools/references/known-sources.md) and searches beyond them. For AI skills it also follows the discovery procedure in Vercel's [find-skills](https://github.com/vercel-labs/skills/tree/main/skills/find-skills) when available.
 
 The full instructions are in [SKILL.md](skills/find-tools/SKILL.md).
 

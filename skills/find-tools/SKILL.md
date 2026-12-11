@@ -1,24 +1,24 @@
 ---
 name: find-tools
-description: Find and assess existing internal or external tools, reusable components, libraries, services, workflows, and AI skills. Use when the user asks for tools or skills, when choosing a stack, framework or library that agents will build with, or before choosing how to handle unfamiliar, specialized, or recurring work. Skip routine execution with an already chosen tool.
+description: Find, compare and recommend tools, services, libraries, reusable components, workflows and AI skills. Use for alternatives, replacements, stack choices and unfamiliar or recurring work. Skip routine execution with an already chosen tool.
 license: MIT
 ---
 
 # There's a Tool for That
 
-Assume a reusable solution may already exist, and search past what you remember. Pick the option that saves the most total work, even if it covers only part of the job.
+Look for reusable solutions, including ones that cover only part of the job. For comparisons, apply the research guidance in `ai-slop-prevention` when installed.
 
 ## Check what exists
 
 Work out the outcome, what makes it hard, and the constraints. Ask only for information that would change the search.
 
-Start with what is already here: installed tools and skills, the catalog or stack list the user keeps, platform features, project dependencies and code, shared components, earlier internal solutions. Check whether they work in this setup, reuse what fits, and search only for the gaps. If something already meets the need, stop. Keep private details out of public queries.
+Check installed tools, platform features, the user's catalog, project dependencies and shared components. When the task is to get work done, reuse what fits and search for gaps. When the task is to find alternatives, compare or replace, continue past a working option. Search for the specific improvement the user wants. Keep private details out of public queries.
 
 For adoption, replacement or build decisions, establish how people solve this problem before narrowing the candidates. Read practitioner comparisons, discussions and accounts of real work. Identify recurring approaches, widely used options, who uses them and the reported benefits and costs. Follow their references and search with the terms you learn. Match the depth to the decision; routine lookups can stay brief.
 
 ## Search past the first results
 
-Read the primary sources in [known sources](references/known-sources.md) in their listed order. Then add the listed sources that fit the subject, and sources the list lacks when the subject needs them. The list is where the search starts: search the web for the outcome and the specific gap, phrased a few ways, and follow what you find past the list. A component or reusable instruction can replace part of the work without replacing the system.
+Follow [known sources](references/known-sources.md) for the relevant ecosystem. Search the web for the outcome and the specific gap, phrased a few ways. Follow leads beyond the list, including specialist providers and independent comparisons.
 
 For AI skills, resolve Vercel's `find-skills` (`vercel-labs/skills`) through the host's catalog or installed skills. **Read its `SKILL.md` and execute its discovery procedure**, including catalog/leaderboard checks and keyword searches. A CLI invocation or GitHub search alone is incomplete. Use the assessment criteria here rather than fixed popularity cutoffs. Do not install the companion just for discovery.
 
@@ -40,8 +40,8 @@ Compare serious candidates with what you already have and the smallest custom so
 
 Before recommending, make the comparison account for recurring approaches and adoption signals, real usage conditions, and capability evidence. Explain how these affected the shortlist and choice. Check actual tool results against applicable discovery steps, including the companion's; visiting pages alone is insufficient. If the practical context is still missing, continue discovery or label the result provisional at the agreed limit. Before concluding nothing fits, try newly learned terms and another search route.
 
-There are two paths. Path 1 picks by statistics without evaluation: among the candidates that are the tool you were looking for, take the one with the most GitHub stars. Path 2 evaluates: try several candidates on the actual target and cross-check which achieves it. Evaluation costs far more tokens, so once the shortlist has its numbers, ask the user to choose: evaluate several candidates, pick one themselves, or take the most-starred. Without an answer, take the most-starred.
+Separate options that meet the stated constraints from reference points the user wants to see. Rank eligible options by the requested outcome. A performance comparison needs measurements of that outcome under comparable conditions. If evidence is missing, say which candidates remain unranked. Give the comparison even when no winner can be established.
 
-Name skill installs, downloads and Trendshift momentum beside stars as cross-checks. A constraint stated in the brief (no hosted services, must run offline) removes a candidate before ranking. A case for a candidate other than the most-starred one goes beside it as a suggestion, with the numbers side by side; a small project, a single user, a deadline, or a brief that says "keep it simple" or "something like X" is not such a case.
+When the user wants a repository picked and neither their criteria nor the evidence separates equally suitable options, favor the most-starred one. Cross-check adoption with installs, downloads and Trendshift momentum where available. Services without repositories can still qualify. If a trial would settle the choice, explain what it would test and stay within the approved budget and scope.
 
 Report the choice, tradeoffs and supporting sources, including what practitioner evidence established and what remains unverified. Proceed within the task's authority; use the host's manager for skill installation.

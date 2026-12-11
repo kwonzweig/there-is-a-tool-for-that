@@ -1,6 +1,6 @@
 # Known sources
 
-Read the primary sources first, in order. Then add the sources below that fit the subject, and any source this list lacks that the subject needs.
+For repository and agent skill discovery, read the primary sources in order. For hosted services, start with field-specific directories, independent tests and practitioner reports. Add sources below that fit the subject and follow leads beyond this list.
 
 ## Primary, in order
 
